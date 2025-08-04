@@ -1,0 +1,21 @@
+h1{
+    text-align: center;
+    font-size: 100px;
+    color: #ad66a9;
+    box-shadow: 5px 5px 5px;
+
+}
+.narges{
+    width: 600px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+
+}
+img{
+    width: 600px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    box-shadow: 15px 15px 20px #ad66a9;
+}
